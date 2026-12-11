@@ -1,0 +1,24 @@
+plugins {
+    id 'application'
+}
+
+repositories {
+    mavenCentral()
+    maven {
+        url = uri('https://maroontress.github.io/maven')
+    }
+}
+
+dependencies {
+    implementation 'com.maroontress:nuget-scraper:1.1.1'
+}
+
+application {
+    mainClass = 'com.example.Demo'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
